@@ -12,7 +12,7 @@
   <img src="https://skillicons.dev/icons?i=react,nodejs,tauri,git,github,vscode,windows" alt="React, Node.js, Tauri, Git, GitHub, VS Code, Windows" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=sebitas80&theme=bear&show_icons=true&hide_border=true&locale=es" alt="Estadísticas de GitHub de sebitas80" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=sebitas80&theme=github_dark&show_icons=true&hide_border=true&locale=es" alt="Estadísticas de GitHub de sebitas80" />
 </p>
 <p align="center">
   <picture>
