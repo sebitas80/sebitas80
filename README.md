@@ -39,7 +39,7 @@
   <a href="https://github.com/microsoft/windows-rs"><img src="https://skillicons.dev/icons?i=windows" width="48" height="48" alt="Windows" title="Windows" /></a>
 </p>
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=sebitas80&theme=github_dark&show_icons=true&hide_border=true&locale=es" alt="Estadísticas de GitHub de sebitas80" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=sebitas80&theme=monokai&show_icons=true&hide_border=true&locale=es" alt="Estadísticas de GitHub de sebitas80" />
 </p>
 <p align="center">
   <picture>
