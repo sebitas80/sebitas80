@@ -3,10 +3,10 @@
   Especializado en Rust, React y TypeScript. También creo apps de escritorio y herramientas en Python. Desde Argentina 🇦🇷
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust,ts,js,go,java,c,cpp,cs,php,ruby,swift,kotlin,scala,dart,lua,r,haskell,elixir,bash,powershell,html,css&perline=12" alt="Python, Rust, TypeScript, JavaScript, Go, Java, C, C++, C#, PHP, Ruby, Swift, Kotlin, Scala, Dart, Lua, R, Haskell, Elixir, Bash, PowerShell, HTML, CSS" />
-</p>
-<p align="center">
-  <a href="https://github.com/anthropics/rattle"><img src="https://img.shields.io/badge/Rattle-242938?style=for-the-badge" height="40" alt="Rattle" /></a>
+  <img src="https://skillicons.dev/icons?i=python,rust,ts,js,go,java,c,cpp,cs,php,ruby,swift&perline=12" alt="Python, Rust, TypeScript, JavaScript, Go, Java, C, C++, C#, PHP, Ruby, Swift" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=kotlin,scala,dart,lua,r,haskell,elixir,bash,powershell,html,css&perline=11" alt="Kotlin, Scala, Dart, Lua, R, Haskell, Elixir, Bash, PowerShell, HTML, CSS" />
+  <a href="https://github.com/anthropics/rattle"><img src="rattle.svg" width="48" height="48" alt="Rattle" title="Rattle" /></a>
 </p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nodejs,tauri,git,github,vscode,windows" alt="React, Node.js, Tauri, Git, GitHub, VS Code, Windows" />
