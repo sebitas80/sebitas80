@@ -1,8 +1,6 @@
 <h1 align="center">👋 sebitas80 / Desarrollador Full-Stack Intermedio</h1>
 <p align="center">
-  Especializado en Rust, React, TypeScript, Python, HTML y C++. También creo apps de escritorio y tools. Desde Argentina 🇦🇷
-  <br />
-  Tengo 15 años, llevo 3 programando y sé usar la IA para crear mis proyectos.
+  Tengo 15 años, soy de Argentina <img src="https://flagcdn.com/20x15/ar.png" width="20" height="15" alt="bandera de Argentina" /> y llevo 3 programando. Especializado en Rust, React, TypeScript, Python, HTML y C++. Creo apps de escritorio y tools, y sé usar IA para impulsar mis proyectos.
 </p>
 <p align="center">
   <a href="https://github.com/sebitas80?tab=repositories"><img src="https://raw.githubusercontent.com/sebitas80/sebitas80/output/logro-descargas.svg" width="220" height="95" alt="Descargas totales de mis repos" /></a>
