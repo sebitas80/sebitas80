@@ -1,4 +1,4 @@
-<h1 align="center">👋 sebitas80 / Desarrollador de apps de escritorio</h1>
+<h1 align="center">👋 sebitas80 / Desarrollador Full-Stack Intermedio</h1>
 <p align="center">
   Hago apps de escritorio y herramientas en TypeScript, Python y Rust. Desde Argentina 🇦🇷
 </p>
