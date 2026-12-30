@@ -3,6 +3,10 @@
   Especializado en Rust, React y TypeScript. También creo apps de escritorio y herramientas en Python. Desde Argentina 🇦🇷
 </p>
 <p align="center">
+  <a href="https://github.com/sebitas80?tab=repositories"><img src="logro-descargas.svg" width="300" height="130" alt="50 descargas en mis repos" /></a>
+  <a href="https://github.com/sebitas80?tab=repositories"><img src="logro-estrellas.svg" width="300" height="130" alt="4 estrellas totales en mis repos" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/python/cpython"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" title="Python" /></a>
   <a href="https://github.com/rust-lang/rust"><img src="https://skillicons.dev/icons?i=rust" width="48" height="48" alt="Rust" title="Rust" /></a>
   <a href="https://github.com/microsoft/TypeScript"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript" /></a>
