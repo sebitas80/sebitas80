@@ -1,6 +1,6 @@
 <h1 align="center">👋 sebitas80 / Desarrollador Full-Stack Intermedio</h1>
 <p align="center">
-  Especializado en Rust, React y TypeScript. También creo apps de escritorio y herramientas en Python. Desde Argentina 🇦🇷
+  Especializado en Rust, React, TypeScript, Python, HTML y C++. También creo apps de escritorio y tools. Desde Argentina 🇦🇷
 </p>
 <p align="center">
   <a href="https://github.com/sebitas80?tab=repositories"><img src="https://raw.githubusercontent.com/sebitas80/sebitas80/output/logro-descargas.svg" width="220" height="95" alt="Descargas totales de mis repos" /></a>
