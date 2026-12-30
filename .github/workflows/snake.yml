@@ -35,3 +35,8 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+# Una sola ejecución a la vez: la nueva cancela a las anteriores
+concurrency:
+  group: perfil
+  cancel-in-progress: true
