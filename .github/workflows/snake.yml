@@ -34,7 +34,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&theme=monokai&show_icons=true&hide_border=true&locale=es
+          options: username=${{ github.repository_owner }}&theme=monokai&show_icons=true&hide_border=true&locale=es&hide=prs,contribs
           path: dist/estadisticas.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
