@@ -22,7 +22,7 @@ async function all(route) {
 const repos = await all(`users/${USER}/repos`);
 let downloads = 0;
 let stars = 0;
-/ Los forks son proyectos de otros: no se cuentan
+// Los forks son proyectos de otros: no se cuentan
 for (const repo of repos.filter((r) => !r.fork)) {
   stars += repo.stargazers_count;
   for (const release of await all(`repos/${USER}/${repo.name}/releases`)) {
