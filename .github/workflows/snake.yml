@@ -29,6 +29,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      # Si falla, el flujo se corta y quedan las imágenes anteriores
+      - name: Tarjeta de estadísticas
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&theme=monokai&show_icons=true&hide_border=true&locale=es
+          path: dist/estadisticas.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
